@@ -57,3 +57,7 @@ The dataset used in this project is from [Inside Airbnb](http://insideairbnb.com
 
 #### Reach out to me
 [Linkedin](https://www.linkedin.com/in/nicoletangsy/)<br>   [Kaggle](https://www.kaggle.com/nicoletangsy)<br>    [Matters - My study journal in Chinese](https://matters.news/@coletangsy)
+
+## Repository language
+
+Write all repository content in English. Check new and edited content against the [language rules](AGENTS.md#repository-language) before opening a pull request.
